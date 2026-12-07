@@ -1,2 +1,0 @@
-# Zs
-Studyplan
